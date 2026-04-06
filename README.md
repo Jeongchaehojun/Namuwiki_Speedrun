@@ -4,7 +4,9 @@
 
 ## 🎮 플레이하기
 
-👉 **[나무위키 스피드런 바로가기](https://jeongchaehojun.github.io/Namuwiki_Speedrun/)**
+👉 **[나무위키 스피드런 바로가기](https://jeongchaehojun.github.io/Namuwiki_Speedrun/)** <br/>
+👉 이거 눌러도 됨. https://jeongchaehojun.github.io/Namuwiki_Speedrun/
+
 
 ## 📖 게임 방법
 
